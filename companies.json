@@ -25,9 +25,9 @@
             "Apple TV+"
         ],
         "market_data": {
-            "price": 338.65,
-            "mktCap": 4921323159552,
-            "pe": 37.711582,
+            "price": 338.515,
+            "mktCap": 4919361798144,
+            "pe": 37.696552,
             "rating": "A",
             "rating_score": 4,
             "rating_recommendation": "Buy"
@@ -56,9 +56,9 @@
             "GitHub"
         ],
         "market_data": {
-            "price": 439.91,
-            "mktCap": 3266857140224,
-            "pe": 22.959812,
+            "price": 437.48,
+            "mktCap": 3248811671552,
+            "pe": 22.832987,
             "rating": "A+",
             "rating_score": 5,
             "rating_recommendation": "Strong Buy"
@@ -87,9 +87,9 @@
             "Google Maps"
         ],
         "market_data": {
-            "price": 268.85,
-            "mktCap": 3305241837568,
-            "pe": 14.194826,
+            "price": 272.92728,
+            "mktCap": 3355367964672,
+            "pe": 14.252077,
             "rating": "A+",
             "rating_score": 5,
             "rating_recommendation": "Strong Buy"
@@ -118,9 +118,9 @@
             "Amazon Music"
         ],
         "market_data": {
-            "price": 252.39,
-            "mktCap": 2729127968768,
-            "pe": 20.07876,
+            "price": 254.65,
+            "mktCap": 2753565556736,
+            "pe": 20.258553,
             "rating": "A+",
             "rating_score": 5,
             "rating_recommendation": "Strong Buy"
@@ -149,9 +149,9 @@
             "Workplace"
         ],
         "market_data": {
-            "price": 687.34,
-            "mktCap": 1757006921728,
-            "pe": 23.4507,
+            "price": 681.455,
+            "mktCap": 1741963395072,
+            "pe": 23.249916,
             "rating": "A+",
             "rating_score": 5,
             "rating_recommendation": "Strong Buy"
@@ -180,9 +180,9 @@
             "GeForce NOW"
         ],
         "market_data": {
-            "price": 127.53,
-            "mktCap": 3060719943680,
-            "pe": 13.6981735,
+            "price": 128.245,
+            "mktCap": 3077760090112,
+            "pe": 13.774436,
             "rating": "A",
             "rating_score": 4,
             "rating_recommendation": "Buy"
@@ -212,9 +212,9 @@
             "Supercharger Network"
         ],
         "market_data": {
-            "price": 349.17,
-            "mktCap": 1380184621056,
-            "pe": 387.9667,
+            "price": 365.02,
+            "mktCap": 1442835726336,
+            "pe": 405.5778,
             "rating": "A",
             "rating_score": 4,
             "rating_recommendation": "Buy"
@@ -242,9 +242,9 @@
             "Treasury Services"
         ],
         "market_data": {
-            "price": 302.9,
-            "mktCap": 804384145408,
-            "pe": 12.705537,
+            "price": 299.5101,
+            "mktCap": 795381923840,
+            "pe": 12.563343,
             "rating": "A",
             "rating_score": 4,
             "rating_recommendation": "Buy"
@@ -272,9 +272,9 @@
             "Visa Token Service"
         ],
         "market_data": {
-            "price": 429.4,
-            "mktCap": 800530038784,
-            "pe": 34.853897,
+            "price": 431.905,
+            "mktCap": 805200134144,
+            "pe": 35.057224,
             "rating": "A+",
             "rating_score": 5,
             "rating_recommendation": "Strong Buy"
@@ -302,9 +302,9 @@
             "Walmart Pay"
         ],
         "market_data": {
-            "price": 124.17,
-            "mktCap": 983236411392,
-            "pe": 44.98913,
+            "price": 122.57,
+            "mktCap": 970566860800,
+            "pe": 44.40942,
             "rating": "A",
             "rating_score": 4,
             "rating_recommendation": "Buy"
@@ -333,9 +333,9 @@
             "Home Care"
         ],
         "market_data": {
-            "price": 173.06,
-            "mktCap": 401115512832,
-            "pe": 26.063253,
+            "price": 173.32,
+            "mktCap": 401718181888,
+            "pe": 26.102411,
             "rating": "A",
             "rating_score": 4,
             "rating_recommendation": "Buy"
@@ -364,9 +364,9 @@
             "Consumer Healthcare"
         ],
         "market_data": {
-            "price": 258.48,
-            "mktCap": 622241579008,
-            "pe": 39.223064,
+            "price": 259.7625,
+            "mktCap": 625328979968,
+            "pe": 39.41768,
             "rating": "A",
             "rating_score": 4,
             "rating_recommendation": "Buy"
@@ -395,9 +395,9 @@
             "Distribution"
         ],
         "market_data": {
-            "price": 94.18,
-            "mktCap": 405153153024,
-            "pe": 27.618767,
+            "price": 93.78,
+            "mktCap": 403432407040,
+            "pe": 27.501465,
             "rating": "A",
             "rating_score": 4,
             "rating_recommendation": "Buy"
@@ -426,9 +426,9 @@
             "Research"
         ],
         "market_data": {
-            "price": 27.82,
-            "mktCap": 158569938944,
-            "pe": 40.31884,
+            "price": 27.75,
+            "mktCap": 158170939392,
+            "pe": 40.217392,
             "rating": "A",
             "rating_score": 4,
             "rating_recommendation": "Buy"
@@ -456,9 +456,9 @@
             "Pro Services"
         ],
         "market_data": {
-            "price": 346.02,
-            "mktCap": 345276809216,
-            "pe": 24.282104,
+            "price": 344.3681,
+            "mktCap": 343628480512,
+            "pe": 24.166183,
             "rating": "A",
             "rating_score": 4,
             "rating_recommendation": "Buy"
@@ -486,9 +486,9 @@
             "Streaming"
         ],
         "market_data": {
-            "price": 131.7,
-            "mktCap": 224947503104,
-            "pe": 23.392538,
+            "price": 132.74,
+            "mktCap": 226723872768,
+            "pe": 23.577265,
             "rating": "A",
             "rating_score": 4,
             "rating_recommendation": "Buy"
@@ -515,9 +515,9 @@
             "DVD Rental"
         ],
         "market_data": {
-            "price": 61.89,
-            "mktCap": 254140514304,
-            "pe": 17.887283,
+            "price": 59.885,
+            "mktCap": 245907324928,
+            "pe": 17.307802,
             "rating": "A",
             "rating_score": 4,
             "rating_recommendation": "Buy"
@@ -544,9 +544,9 @@
             "Research"
         ],
         "market_data": {
-            "price": 54.65,
-            "mktCap": 290464759808,
-            "pe": 30.507889,
+            "price": 54.47,
+            "mktCap": 289508032512,
+            "pe": 30.407406,
             "rating": "A",
             "rating_score": 4,
             "rating_recommendation": "Buy"
@@ -574,9 +574,9 @@
             "Cloud Services"
         ],
         "market_data": {
-            "price": 117.58,
-            "mktCap": 463553069056,
-            "pe": 29.542713,
+            "price": 123.8,
+            "mktCap": 488075100160,
+            "pe": 32.925533,
             "rating": "A",
             "rating_score": 4,
             "rating_recommendation": "Buy"
@@ -605,9 +605,9 @@
             "Food"
         ],
         "market_data": {
-            "price": 133.97,
-            "mktCap": 182566436864,
-            "pe": 16.851572,
+            "price": 138.84,
+            "mktCap": 189202972672,
+            "pe": 17.464151,
             "rating": "B",
             "rating_score": 3,
             "rating_recommendation": "Hold"
@@ -634,9 +634,9 @@
             "Information and Technology-Enabled Services"
         ],
         "market_data": {
-            "price": 341.69,
-            "mktCap": 306161975296,
-            "pe": 19.502853,
+            "price": 341.24,
+            "mktCap": 305758732288,
+            "pe": 19.477167,
             "rating": "A",
             "rating_score": 4,
             "rating_recommendation": "Buy"
@@ -666,9 +666,9 @@
             "Marketing"
         ],
         "market_data": {
-            "price": 152.54,
-            "mktCap": 622244593664,
-            "pe": 15.693415,
+            "price": 152.425,
+            "mktCap": 621775486976,
+            "pe": 15.681584,
             "rating": "A",
             "rating_score": 4,
             "rating_recommendation": "Buy"
@@ -695,9 +695,9 @@
             "Cyber and Intelligence Solutions"
         ],
         "market_data": {
-            "price": 661.33,
-            "mktCap": 576134905856,
-            "pe": 34.606487,
+            "price": 660.37,
+            "mktCap": 575298600960,
+            "pe": 34.55625,
             "rating": "A+",
             "rating_score": 5,
             "rating_recommendation": "Strong Buy"
@@ -725,9 +725,9 @@
             "Cloud Computing"
         ],
         "market_data": {
-            "price": 164.55,
-            "mktCap": 130981806080,
-            "pe": 14.408932,
+            "price": 167.67,
+            "mktCap": 133465317376,
+            "pe": 14.94385,
             "rating": "A",
             "rating_score": 4,
             "rating_recommendation": "Buy"
@@ -754,9 +754,9 @@
             "Mobile Payments"
         ],
         "market_data": {
-            "price": 55.49,
-            "mktCap": 46093230080,
-            "pe": 10.589695,
+            "price": 55.86,
+            "mktCap": 46400573440,
+            "pe": 10.660306,
             "rating": "B",
             "rating_score": 3,
             "rating_recommendation": "Hold"
@@ -785,9 +785,9 @@
             "Research"
         ],
         "market_data": {
-            "price": 290.78,
-            "mktCap": 513987444736,
-            "pe": 49.962196,
+            "price": 290.425,
+            "mktCap": 513359937536,
+            "pe": 49.9012,
             "rating": "A",
             "rating_score": 4,
             "rating_recommendation": "Buy"
@@ -816,9 +816,9 @@
             "eCommerce"
         ],
         "market_data": {
-            "price": 34.16,
-            "mktCap": 50738147328,
-            "pe": 16.423077,
+            "price": 34.945,
+            "mktCap": 51904114688,
+            "pe": 16.800482,
             "rating": "B",
             "rating_score": 3,
             "rating_recommendation": "Hold"
@@ -847,9 +847,9 @@
             "Biotechnology"
         ],
         "market_data": {
-            "price": 1374.86,
-            "mktCap": 1224649736192,
-            "pe": 44.623825,
+            "price": 1369.423,
+            "mktCap": 1219806756864,
+            "pe": 44.447353,
             "rating": "A",
             "rating_score": 4,
             "rating_recommendation": "Buy"
@@ -878,9 +878,9 @@
             "Animal Health"
         ],
         "market_data": {
-            "price": 139.17,
-            "mktCap": 343088234496,
-            "pe": 139.17,
+            "price": 137.845,
+            "mktCap": 339821789184,
+            "pe": 137.845,
             "rating": "A",
             "rating_score": 4,
             "rating_recommendation": "Buy"
@@ -909,9 +909,9 @@
             "Delivery"
         ],
         "market_data": {
-            "price": 283.78,
-            "mktCap": 200287600640,
-            "pe": 22.450949,
+            "price": 287.96,
+            "mktCap": 203237769216,
+            "pe": 22.781645,
             "rating": "A",
             "rating_score": 4,
             "rating_recommendation": "Buy"
@@ -940,9 +940,9 @@
             "Technology"
         ],
         "market_data": {
-            "price": 22.53,
-            "mktCap": 151772758016,
-            "pe": 12.048129,
+            "price": 22.66,
+            "mktCap": 152648482816,
+            "pe": 12.117647,
             "rating": "A",
             "rating_score": 4,
             "rating_recommendation": "Buy"
@@ -971,9 +971,9 @@
             "Technology"
         ],
         "market_data": {
-            "price": 47.93,
-            "mktCap": 198650593280,
-            "pe": 12.164974,
+            "price": 48.745,
+            "mktCap": 202049159168,
+            "pe": 12.373096,
             "rating": "A",
             "rating_score": 4,
             "rating_recommendation": "Buy"
@@ -1001,9 +1001,9 @@
             "Underwriting"
         ],
         "market_data": {
-            "price": 792.53,
-            "mktCap": 228593074176,
-            "pe": 11.395111,
+            "price": 794.95,
+            "mktCap": 229291081728,
+            "pe": 11.429906,
             "rating": "A",
             "rating_score": 4,
             "rating_recommendation": "Buy"
@@ -1030,9 +1030,9 @@
             "Aerospace Services"
         ],
         "market_data": {
-            "price": 159.87,
-            "mktCap": 126688968704,
-            "pe": 16.498453,
+            "price": 151.95,
+            "mktCap": 120412766208,
+            "pe": 15.681115,
             "rating": "A+",
             "rating_score": 5,
             "rating_recommendation": "Strong Buy"
@@ -1060,9 +1060,9 @@
             "Financial Services"
         ],
         "market_data": {
-            "price": 530.0,
-            "mktCap": 242524913664,
-            "pe": 20.800629,
+            "price": 541.48,
+            "mktCap": 247778082816,
+            "pe": 21.251177,
             "rating": "A",
             "rating_score": 4,
             "rating_recommendation": "Buy"
@@ -1091,9 +1091,9 @@
             "Software"
         ],
         "market_data": {
-            "price": 227.76,
-            "mktCap": 72281579520,
-            "pe": 11.219705,
+            "price": 226.7,
+            "mktCap": 71945175040,
+            "pe": 11.239465,
             "rating": "A",
             "rating_score": 4,
             "rating_recommendation": "Buy"
@@ -1123,9 +1123,9 @@
             "Marketing"
         ],
         "market_data": {
-            "price": 198.47,
-            "mktCap": 387265298432,
-            "pe": 14.571953,
+            "price": 198.695,
+            "mktCap": 387704356864,
+            "pe": 14.588473,
             "rating": "A",
             "rating_score": 4,
             "rating_recommendation": "Buy"
@@ -1154,9 +1154,9 @@
             "Experience Cloud"
         ],
         "market_data": {
-            "price": 207.89,
-            "mktCap": 80910786560,
-            "pe": 11.378762,
+            "price": 209.51,
+            "mktCap": 81541292032,
+            "pe": 11.467432,
             "rating": "B",
             "rating_score": 3,
             "rating_recommendation": "Hold"
@@ -1185,9 +1185,9 @@
             "Education Services"
         ],
         "market_data": {
-            "price": 60.16,
-            "mktCap": 25873874944,
-            "pe": 3.4895592,
+            "price": 61.84,
+            "mktCap": 26596415488,
+            "pe": 3.587007,
             "rating": "A+",
             "rating_score": 5,
             "rating_recommendation": "Strong Buy"
@@ -1218,9 +1218,9 @@
             "Custom Silicon"
         ],
         "market_data": {
-            "price": 420.28,
-            "mktCap": 695590977536,
-            "pe": 89.80342,
+            "price": 437.08,
+            "mktCap": 723396067328,
+            "pe": 93.393166,
             "rating": "A+",
             "rating_score": 5,
             "rating_recommendation": "Strong Buy"
@@ -1249,9 +1249,9 @@
             "物流運輸"
         ],
         "market_data": {
-            "price": 60.37,
-            "mktCap": 123269390336,
-            "pe": 35.511765,
+            "price": 61.335,
+            "mktCap": 125239820288,
+            "pe": 36.07941,
             "rating": "A",
             "rating_score": 4,
             "rating_recommendation": "Buy"
@@ -1279,9 +1279,9 @@
             "無線通訊解決方案"
         ],
         "market_data": {
-            "price": 155.65,
-            "mktCap": 166545489920,
-            "pe": 11.927202,
+            "price": 153.94,
+            "mktCap": 164715806720,
+            "pe": 12.121261,
             "rating": "B",
             "rating_score": 3,
             "rating_recommendation": "Hold"
@@ -1310,9 +1310,9 @@
             "藥局與光學服務"
         ],
         "market_data": {
-            "price": 1048.88,
-            "mktCap": 465493983232,
-            "pe": 50.524086,
+            "price": 1039.98,
+            "mktCap": 461544161280,
+            "pe": 50.095375,
             "rating": "A",
             "rating_score": 4,
             "rating_recommendation": "Buy"
@@ -1340,9 +1340,9 @@
             "遊戲內微交易服務"
         ],
         "market_data": {
-            "price": 231.96,
-            "mktCap": 43426041856,
-            "pe": 22.212435,
+            "price": 224.17,
+            "mktCap": 41967648768,
+            "pe": 21.466465,
             "rating": "A+",
             "rating_score": 5,
             "rating_recommendation": "Strong Buy"
@@ -1370,9 +1370,9 @@
             "線上健身課程"
         ],
         "market_data": {
-            "price": 52.39,
-            "mktCap": 3906649856,
-            "pe": 17.819727,
+            "price": 53.795,
+            "mktCap": 4011418624,
+            "pe": 18.297619,
             "rating": "A",
             "rating_score": 4,
             "rating_recommendation": "Buy"
@@ -1401,9 +1401,9 @@
             "企業銀行服務"
         ],
         "market_data": {
-            "price": 45.33,
-            "mktCap": 312786485248,
-            "pe": 10.844499,
+            "price": 45.21,
+            "mktCap": 311919378432,
+            "pe": 10.788625,
             "rating": "A",
             "rating_score": 4,
             "rating_recommendation": "Buy"
@@ -1440,9 +1440,9 @@
             "Amazon.com Inc."
         ],
         "market_data": {
-            "price": 705.29,
+            "price": 710.26,
             "mktCap": null,
-            "pe": 21.395536,
+            "pe": 21.546307,
             "rating": "N/A",
             "rating_score": "-",
             "rating_recommendation": "N/A"
@@ -1480,9 +1480,9 @@
             "NVIDIA Corp."
         ],
         "market_data": {
-            "price": 640.57,
+            "price": 647.9701,
             "mktCap": null,
-            "pe": 24.05928,
+            "pe": 24.337223,
             "rating": "N/A",
             "rating_score": "-",
             "rating_recommendation": "N/A"
@@ -1519,9 +1519,9 @@
             "Amazon.com Inc."
         ],
         "market_data": {
-            "price": 348.38,
+            "price": 350.71,
             "mktCap": null,
-            "pe": 21.380316,
+            "pe": 21.523308,
             "rating": "N/A",
             "rating_score": "-",
             "rating_recommendation": "N/A"
@@ -1558,9 +1558,9 @@
             "Amazon.com Inc."
         ],
         "market_data": {
-            "price": 648.43,
+            "price": 652.875,
             "mktCap": null,
-            "pe": 21.905777,
+            "pe": 22.05594,
             "rating": "N/A",
             "rating_score": "-",
             "rating_recommendation": "N/A"
@@ -1597,9 +1597,9 @@
             "Microsoft Corp."
         ],
         "market_data": {
-            "price": 490.21,
+            "price": 491.3772,
             "mktCap": null,
-            "pe": 18.999903,
+            "pe": 19.045143,
             "rating": "N/A",
             "rating_score": "-",
             "rating_recommendation": "N/A"
@@ -1636,9 +1636,9 @@
             "Roku Inc."
         ],
         "market_data": {
-            "price": 69.29,
+            "price": 70.62,
             "mktCap": null,
-            "pe": 44.72111,
+            "pe": 45.57952,
             "rating": "N/A",
             "rating_score": "-",
             "rating_recommendation": "N/A"
@@ -1675,9 +1675,9 @@
             "Bank of America Corp."
         ],
         "market_data": {
-            "price": 54.31,
+            "price": 54.415,
             "mktCap": null,
-            "pe": 15.425988,
+            "pe": 15.455812,
             "rating": "N/A",
             "rating_score": "-",
             "rating_recommendation": "N/A"
@@ -1714,9 +1714,9 @@
             "Eli Lilly and Co."
         ],
         "market_data": {
-            "price": 179.46,
+            "price": 179.55,
             "mktCap": null,
-            "pe": 30.690247,
+            "pe": 30.705637,
             "rating": "N/A",
             "rating_score": "-",
             "rating_recommendation": "N/A"
@@ -1753,9 +1753,9 @@
             "ConocoPhillips"
         ],
         "market_data": {
-            "price": 58.82,
+            "price": 58.86,
             "mktCap": null,
-            "pe": 12.965146,
+            "pe": 12.973963,
             "rating": "N/A",
             "rating_score": "-",
             "rating_recommendation": "N/A"
@@ -1792,9 +1792,9 @@
             "ACM Research, Inc."
         ],
         "market_data": {
-            "price": 263.25,
+            "price": 264.64,
             "mktCap": null,
-            "pe": 13.793024,
+            "pe": 13.865853,
             "rating": "N/A",
             "rating_score": "-",
             "rating_recommendation": "N/A"
@@ -1831,9 +1831,9 @@
             "Alibaba Group Holding Ltd"
         ],
         "market_data": {
-            "price": 53.07,
+            "price": 53.045,
             "mktCap": null,
-            "pe": 13.227502,
+            "pe": 13.221271,
             "rating": "N/A",
             "rating_score": "-",
             "rating_recommendation": "N/A"
