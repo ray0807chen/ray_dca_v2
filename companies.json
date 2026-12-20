@@ -304,7 +304,7 @@
         "market_data": {
             "price": 121.78,
             "mktCap": 964311252992,
-            "pe": 44.123188,
+            "pe": 46.30418,
             "rating": "A",
             "rating_score": 4,
             "rating_recommendation": "Buy"
@@ -428,7 +428,7 @@
         "market_data": {
             "price": 25.79,
             "mktCap": 146999230464,
-            "pe": 37.376812,
+            "pe": 36.842857,
             "rating": "A",
             "rating_score": 4,
             "rating_recommendation": "Buy"
@@ -458,7 +458,7 @@
         "market_data": {
             "price": 332.2,
             "mktCap": 331486527488,
-            "pe": 23.31228,
+            "pe": 23.069447,
             "rating": "A",
             "rating_score": 4,
             "rating_recommendation": "Buy"
@@ -488,7 +488,7 @@
         "market_data": {
             "price": 129.12,
             "mktCap": 220540780544,
-            "pe": 22.934278,
+            "pe": 22.455652,
             "rating": "A",
             "rating_score": 4,
             "rating_recommendation": "Buy"
@@ -818,7 +818,7 @@
         "market_data": {
             "price": 31.75,
             "mktCap": 47158554624,
-            "pe": 15.264423,
+            "pe": 17.837078,
             "rating": "B",
             "rating_score": 3,
             "rating_recommendation": "Hold"
@@ -880,7 +880,7 @@
         "market_data": {
             "price": 136.02,
             "mktCap": 335322742784,
-            "pe": 136.02,
+            "pe": 137.39394,
             "rating": "A",
             "rating_score": 4,
             "rating_recommendation": "Buy"
@@ -973,7 +973,7 @@
         "market_data": {
             "price": 50.11,
             "mktCap": 207685828608,
-            "pe": 12.718274,
+            "pe": 12.783163,
             "rating": "A",
             "rating_score": 4,
             "rating_recommendation": "Buy"
@@ -1251,7 +1251,7 @@
         "market_data": {
             "price": 59.83,
             "mktCap": 122166771712,
-            "pe": 35.19412,
+            "pe": 36.04217,
             "rating": "A",
             "rating_score": 4,
             "rating_recommendation": "Buy"
@@ -1312,7 +1312,7 @@
         "market_data": {
             "price": 1041.02,
             "mktCap": 461976829952,
-            "pe": 47.49179,
+            "pe": 46.51564,
             "rating": "A",
             "rating_score": 4,
             "rating_recommendation": "Buy"
@@ -1342,7 +1342,7 @@
         "market_data": {
             "price": 210.01,
             "mktCap": 39316705280,
-            "pe": 20.110508,
+            "pe": 20.177826,
             "rating": "A+",
             "rating_score": 5,
             "rating_recommendation": "Strong Buy"
@@ -1403,7 +1403,7 @@
         "market_data": {
             "price": 46.56,
             "mktCap": 321273757696,
-            "pe": 11.112172,
+            "pe": 11.007092,
             "rating": "A",
             "rating_score": 4,
             "rating_recommendation": "Buy"
@@ -1638,7 +1638,7 @@
         "market_data": {
             "price": 76.7,
             "mktCap": null,
-            "pe": 49.50367,
+            "pe": 40.49727,
             "rating": "N/A",
             "rating_score": "-",
             "rating_recommendation": "N/A"
