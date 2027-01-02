@@ -1342,7 +1342,7 @@
         "market_data": {
             "price": 204.85,
             "mktCap": 38350684160,
-            "pe": 19.616388,
+            "pe": 19.478434,
             "rating": "A+",
             "rating_score": 5,
             "rating_recommendation": "Strong Buy"
@@ -1372,7 +1372,7 @@
         "market_data": {
             "price": 54.23,
             "mktCap": 4043856128,
-            "pe": 18.259258,
+            "pe": 18.445578,
             "rating": "A",
             "rating_score": 4,
             "rating_recommendation": "Buy"
